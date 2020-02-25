@@ -20,9 +20,13 @@ alias.logs log --color --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %
 
 
 git rm --cached .idea/
+
 echo '.idea' >> .gitignore
+
 git add .gitignore
+
 git commit -m "Removed .idea files"
+
 git push origin <branch>
 
 터미널
