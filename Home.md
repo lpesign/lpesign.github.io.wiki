@@ -18,6 +18,7 @@ alias.logg log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Cre
 alias.logs log --color --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
 
 
+올라간 파일 ignore alias
 
 git rm --cached .idea/
 
