@@ -18,6 +18,20 @@ alias.logg log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Cre
 alias.logs log --color --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
 
 
+# Once the files are committed adding them to .gitignore will not help,
+# you must remove them from the index
+# Remove the file from the repository
+git rm --cached .idea/
+
+# now update your gitignore file to ignore this folder
+echo '.idea' >> .gitignore
+
+# add the .gitignore file to your index
+git add .gitignore
+
+git commit -m "Removed .idea files"
+git push origin <branch>
+
 터미널
 
  ls -alSh
