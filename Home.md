@@ -37,8 +37,9 @@ git 100mb
 레퍼런스
 https://help.github.com/en/github/managing-large-files/versioning-large-files
 
-
+```
 $ git lfs install
+```
 Updated pre-push hook.
 Git LFS initialized.
 
