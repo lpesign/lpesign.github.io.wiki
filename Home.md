@@ -1,9 +1,9 @@
 git
 
 
-글로벌 Git 설정 파일:
+#글로벌 Git 설정 파일:
 
-위치: ~/.gitconfig
+##위치: ~/.gitconfig
 이 파일은 모든 Git 프로젝트에 적용되는 설정을 담고 있습니다.
 경로: /Users/your-username/.gitconfig
 로컬 Git 설정 파일:
