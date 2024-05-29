@@ -17,6 +17,12 @@ git
 
 경로: /path/to/your/repository/.git/config
 
+```
+[alias]
+	aliases = config --get-regexp alias
+	logs = log --color --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit -10 --graph
+```
+
 
 git submodule add <rpository>[path]
 
